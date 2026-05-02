@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Find Your Grade</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        Welcome to findoutGrade.com
+    </nav>
+    <div class="main">
+        <div class="boxes">
+            <h1>Let's Find your Grade</h1>
+            <div class="box">
+                <label for="Bangla">Bangla</label>
+                <input type="text" required name="Bangla" placeholder="Enter Score" class="input" id="Bangla">
+            </div>
+            <div class="box">
+                <label for="English">English</label>
+                <input type="text" required name="English" placeholder="Enter Score" class="input" id="English">
+            </div>
+            <div class="box">
+                <label for="Math">Math</label>
+                <input type="text" required name="Math" placeholder="Enter Score" class="input" id="Math">
+            </div>
+            <div class="box">
+                <label for="Science">Science</label>
+                <input type="text" required name="Science" placeholder="Enter Score" class="input" id="Science">
+            </div>
+            <input type="submit" id="result" value="See result">
+            <div class="data content">
+                <p class="total">Your Total Score is</p>
+                <p class="grade">Your Overall Grade is</p>
+                <p class="bangla">Your Grade in Bangla is</p>
+                <p class="english">Your Grade in English is</p>
+                <p class="math">Your Grade in Math is</p>
+                <p class="science">Your Grade in Science is</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="./formula.js"></script>
+</body>
+</html>
